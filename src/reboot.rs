@@ -27,7 +27,7 @@ pub fn reboot_check() {
                     println!("{}", format!("Rebooting in {} seconds. Press Ctrl + C to quit.", i).red());
                         thread::sleep(Duration::from_secs(1));
                     }
-                    let _ = Command::new("sudo").arg("reboot").status();
+                    let _ = Command::new("reboot").status();
                 } else {
                     println!("{}", "Some core packages may not work properly while in this session. Rebooting is highly recommended.".red());
                 }

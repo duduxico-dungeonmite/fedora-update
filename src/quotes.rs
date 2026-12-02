@@ -17,7 +17,11 @@ pub fn end_quote() {
         "Rust is easier, they... Wait-",
         "If updating is sure to result in stability, then you should update! Sun Tzu said that, probably.",
         "Is this..? MON DIEU!!",
-        "I fear no man... But that thing... It scares me."
+        "I fear no man... But that thing... It scares me.",
+        "Works on my machine. Ship it.",
+        "Nothing exploded. Probably.",
+        "Travel now, where you can update them now, where you can let mut all!",
+        "Do NOT let Torvalds (or rms) see this."
     ];
     if let Some(quote) = quotes.choose(&mut rand::rng()) {
         println!("{}", format!("=={}==", quote).purple());
